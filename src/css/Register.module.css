@@ -1,0 +1,98 @@
+
+
+.heading{
+    top: 40px;
+left: 20px;
+width: 188px;
+height: 69px;
+/* UI Properties */
+text-align: left;
+font: normal normal medium  "Rubik";
+font-size: 28px;
+line-height: 36px;
+font-weight: 500;
+letter-spacing: 0px;
+color: #1D2226;
+opacity: 1;
+
+position: absolute;
+
+}
+
+
+.subHeading{
+    top: 123px;
+left: 20px;
+width: 232px;
+height: 48px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal 18px/26px Rubik;
+letter-spacing: 0px;
+color: #1D2226;
+opacity: 0.6;
+position: absolute;
+}
+
+
+.inputBrd{
+    width: 335px;
+    height: 40px;
+    border: 1px solid #CBCBCB;
+    border-radius: 6px;
+    opacity: 1;
+    position: absolute;
+padding-left: 18px;
+    color: #1D2226;
+    
+}
+
+
+.labelText{
+    left: 34px;
+    height: 15px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal  "Rubik";
+font-size: 13px;
+line-height: 1;
+letter-spacing: 0px;
+opacity: 1;
+position: absolute;
+color: #6C25FF;
+z-index: 10;
+background: #F7F8F9;
+}
+
+
+.agencyText{
+    top: 474px;
+left: 20px;
+width: 125px;
+height: 15px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal "Rubik";
+font-size: 13px;
+line-height: 17px;
+letter-spacing: 0px;
+opacity: 1;
+}
+
+
+
+.marryDoe{
+    left: 37px;
+width: 64px;
+height: 12px;
+/* UI Properties */
+color: #1D2226;
+opacity: 1;
+position: absolute;
+font-size: 13px;
+}
+
+input[type="radio"]{
+    accent-color: #6C25FF;
+    
+}

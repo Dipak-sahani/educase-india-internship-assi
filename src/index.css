@@ -1,0 +1,28 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap");
+
+
+@import "tailwindcss";
+
+
+
+@theme {
+  /* set a design token for the app font */
+  --font-sans: 'Rubik', ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji";
+}
+
+/* 4) Force Rubik globally as the base font */
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+  }
+}
+
+
+*{
+  margin: 0;
+  padding: 0;
+}

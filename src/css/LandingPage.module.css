@@ -1,0 +1,76 @@
+
+
+.screen{
+    top: 0px;
+left: 0px;
+width: 375px;
+height: 812px;
+/* UI Properties */
+background: #F7F8F9 0% 0% no-repeat padding-box;
+opacity: 1;
+position: relative;
+}
+
+
+.headingline{
+    top: 549px;
+left: 20px;
+width: 231px;
+height: 33px;
+/* UI Properties */
+text-align: left;
+
+font: normal normal 500 28px/32px "Rubik", sans-serif;
+
+letter-spacing: 0px;
+color: #1D2226;
+opacity: 1;
+position: relative;
+
+}
+
+
+.subheading{
+    top: 592px;
+left: 20px;
+width: 232px;
+height: 48px;
+/* UI Properties */
+text-align: left;
+font: normal normal normal 18px/26px "Rubik";
+letter-spacing: 0px;
+color: #1D2226;
+opacity: 0.6;
+position: absolute;
+}
+
+.creatAccBtnText{
+    
+width: 120px;
+height: 19px;
+/* UI Properties */
+text-align: center;
+font: normal normal medium  Rubik;
+font-size: 16px;
+line-height: 1.2;
+display: flex;
+letter-spacing: 0px;
+color: #FFFFFF;
+opacity: 1;
+position: relative;
+
+}
+
+.loginAccBtnText{
+   
+width: 202px;
+height: 19px;
+/* UI Properties */
+font: normal normal medium  Rubik;
+text-align: center;
+line-height: 1.2;
+letter-spacing: 0px;
+font-size: 16px;
+color: #1D2226;
+opacity: 1;
+}
