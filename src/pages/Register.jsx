@@ -13,15 +13,30 @@ export default function CreateAccountForm() {
           Create your PopX account
         </h2>
         
+        <div className={`${styles.marryDoe} top-[155px] `}>
+Marry Doe
+        </div>
+        <div className={`${styles.marryDoe} top-[224px] `}>
+Marry Doe
+        </div>
+        <div className={`${styles.marryDoe} top-[293px] `}>
+Marry Doe
+        </div>
+        <div className={`${styles.marryDoe} top-[362px] `}>
+Marry Doe
+        </div>
+        <div className={`${styles.marryDoe} top-[431px] `}>
+Marry Doe
+        </div>
         <form className="">
           {/* Full Name */}
           <div>
-            <label className={`${styles.labelText} top-[131px] w-[65px] `}>
-              Full Name<span className='text-red-700'>*</span>
+            <label className={`${styles.labelText} top-[131px] w-[65px]`}>
+              <h1 className='w-[60px] '>Full Name <h1 className='text-[#DD4A3D] w-[6px] left-[60px] top-0 absolute'>*</h1></h1>
             </label>
             <input
               type="text"
-              placeholder="Marry Doe"
+              
               className={`${styles.inputBrd} top-[140px] left-[20px] `}
               required
             />
@@ -30,11 +45,12 @@ export default function CreateAccountForm() {
           {/* Phone Number */}
           <div>
             <label className={`${styles.labelText} top-[200px] w-[95px] `}>
-              Phone number<span className='text-red-700'>*</span>
+                <h1 className='w-[90px]'>Phone number<h1 className='text-[#DD4A3D] w-[6px] left-[89px] top-0 absolute'>*</h1></h1>
+              
             </label>
             <input
               type="tel"
-              placeholder="1234567890"
+             
               className={`${styles.inputBrd} top-[209px] left-[20px] `}
               required
             />
@@ -42,12 +58,11 @@ export default function CreateAccountForm() {
 
           {/* Email */}
           <div>
-            <label className={`${styles.labelText} top-[269px] w-[90px] `}>
-              Email address<span className='text-red-700'>*</span>
+            <label className={`${styles.labelText} top-[269px] w-[90px] flex`}>
+              <h1 className='w-[85px]'>Email address<h1 className='text-[#DD4A3D] w-[6px] left-[84px] top-0 absolute'>*</h1></h1>
             </label>
             <input
               type="email"
-              placeholder="marry@example.com"
               className={`${styles.inputBrd} top-[278px] left-[20px] `}
               required
             />
@@ -56,11 +71,10 @@ export default function CreateAccountForm() {
           {/* Password */}
           <div>
             <label className={`${styles.labelText} top-[338px] w-[68px] `}>
-              Password<span className='text-red-700'>*</span>
+             <h1 className='w-[62px]'>Password<h1 className='text-[#DD4A3D] w-[6px] left-[62px] top-0 absolute'>*</h1></h1>
             </label>
             <input
               type="password"
-              placeholder="••••••••"
               className={`${styles.inputBrd} top-[347px] left-[20px] `}
               required
             />
@@ -73,17 +87,17 @@ export default function CreateAccountForm() {
             </label>
             <input
               type="text"
-              placeholder="My Company"
               className={`${styles.inputBrd} top-[416px] left-[20px] `}
             />
           </div>
 
           {/* Are you an Agency? */}
-          <div className='top-[474px] left-[20px] w-[132px] h-[47px] absolute'>
-            <label className={`${styles.agencyText}`}>
+          <div className={`${styles.agencyText}`}>
+            <label >
               Are you an Agency?<span className='text-red-700'>*</span>
             </label>
-            <div className="flex justify-between align-middle">
+
+            <div className="flex gap-2  absolute bottom-0">
                 <input className='size-[22px]'  type="radio" name="agency" value="yes" required defaultChecked={true} />
               <label className="">
                 

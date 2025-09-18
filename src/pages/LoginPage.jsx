@@ -43,14 +43,14 @@ export default function Login() {
           {/* Email */}
           <div className="flex flex-col">
             <label className={`${styles3.labelText} top-[195px] w-[85px] `}>
-              Email address<span className='text-red-700'>*</span>
+              Email address
             </label>
             <input
               type="email"
               name="email"
               value={formData.email}
               onChange={handleChange}
-              placeholder="marry@example.com"
+              placeholder="Enter email address"
               className={`${styles3.inputBrd} top-[204px] left-[20px]`}
               required
             />
@@ -59,14 +59,14 @@ export default function Login() {
           {/* Password */}
           <div className="flex flex-col">
             <label className={`${styles3.labelText} top-[258px] w-[59px] `}>
-              Password<span className='text-red-700'>*</span>
+              Password
             </label>
             <input
               type="password"
               name="password"
               value={formData.password}
               onChange={handleChange}
-              placeholder="••••••••"
+              placeholder="Enter password"
               className={`${styles3.inputBrd} top-[267px] left-[20px]`}
               required
             />

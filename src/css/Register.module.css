@@ -53,9 +53,9 @@ padding-left: 18px;
     height: 15px;
 /* UI Properties */
 text-align: left;
-font: normal normal normal  "Rubik";
+font-weight: normal;
 font-size: 13px;
-line-height: 1;
+line-height: 17px;
 letter-spacing: 0px;
 opacity: 1;
 position: absolute;
@@ -68,8 +68,8 @@ background: #F7F8F9;
 .agencyText{
     top: 474px;
 left: 20px;
-width: 125px;
-height: 15px;
+width: 132px;
+height: 47px;
 /* UI Properties */
 text-align: left;
 font: normal normal normal "Rubik";
@@ -77,6 +77,7 @@ font-size: 13px;
 line-height: 17px;
 letter-spacing: 0px;
 opacity: 1;
+position: relative;
 }
 
 
@@ -88,6 +89,7 @@ height: 12px;
 /* UI Properties */
 color: #1D2226;
 opacity: 1;
+line-height: 1;
 position: absolute;
 font-size: 13px;
 }

@@ -1,12 +1,58 @@
-# React + Vite
+# PopX UI – React + TailwindCSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple **React + TailwindCSS** application that demonstrates a mobile-first design for an authentication flow (Landing → Register/Login → Dashboard → Profile).  
+The UI is designed to look like a **mobile app interface centered on the webpage**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🎨 Pixel-perfect, mobile-first UI with TailwindCSS  
+- 📱 Mobile screen layout (375px container width)  
+- 🔑 Authentication pages (Register, Login) stored in **React state**  
+- 🏠 Landing page with navigation  
+- 👤 Profile page with circular avatar, user details, and bio  
+- ⚡ Seamless page routing with `react-router-dom`  
+- 💾 State management with React Hooks  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Pages
+
+1. **Landing Page**  
+   - Welcome message  
+   - "Create Account" button (#6C25FF)  
+   - "Already Registered? Login" button (#CEB9FA)  
+
+2. **Register Page**  
+   - User details form  
+   - Stores account data in React state  
+
+3. **Login Page**  
+   - Email + Password form  
+   - Authenticates from state and redirects to Dashboard  
+
+4. **Dashboard**  
+   - Shows logged-in user details  
+
+5. **Profile Page**  
+   - Account settings section  
+   - Circular profile image, name, email, and bio  
+
+---
+
+## 🛠️ Tech Stack
+
+- [React.js](https://react.dev/) – Frontend library  
+- [TailwindCSS](https://tailwindcss.com/) – Styling  
+- [React Router](https://reactrouter.com/) – Navigation  
+- State management: React `useState`  
+
+---
+
+## 📦 Installation
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/your-username/popx-ui.git
+   cd popx-ui
